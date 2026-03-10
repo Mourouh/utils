@@ -127,7 +127,7 @@ class App(tk.Frame):
         self.style_entry = ttk.Combobox(self, textvariable=self.style, values=list(common.colours.keys()))
         self.style_entry.grid(column=1, row=self._row, sticky="ew")
         ttk.Label(self, text="Size (WxH)").grid(column=0, row=self.row(), sticky="e")
-        self.size = tk.StringVar(value="1920x1080")
+        self.size = tk.StringVar(value="1280x720")
         self.size_entry = ttk.Entry(self, textvariable=self.size)
         self.size_entry.grid(column=1, row=self._row, sticky="ew")
 

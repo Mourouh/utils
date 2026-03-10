@@ -210,8 +210,8 @@ def main(all_clips: common.Clips, args: common.Args) -> dict[str, list[Path]]:
             show = row["show"].strip()
             country=row["country"].strip().upper()
             path = all_clips[(show, ro)][country]
-            ss1 = float(parse_seconds(row["snippet_start"]) or '50')
-            se1 = float(parse_seconds(row["snippet_end"]) or '70')
+            ss1 = float(parse_seconds(row["snippet_start"]) or '60')
+            se1 = float(parse_seconds(row["snippet_end"]) or '80')
             val = Data(
                 ro=ro,
                 country=country,
